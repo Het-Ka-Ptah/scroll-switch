@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scroll Switch — one-click Natural Scrolling switcher for macOS | HETKAPTAH</title>
+<meta name="description" content="Scroll Switch is a free and open-source macOS menu bar app that switches Apple's Natural Scrolling with one click. Universal binary, no permissions required, GNU GPL v3.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🖱️</text></svg>">
+<style>
+  :root {
+    --bg: #0e0e10;
+    --panel: #17171a;
+    --line: #2a2a2e;
+    --text: #e8e6e3;
+    --muted: #9a978f;
+    --accent: #d9a441;
+    --accent-hover: #e7b85c;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.65;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { color: var(--accent-hover); }
+  .wrap { max-width: 46rem; margin: 0 auto; padding: 0 1.4rem; }
+  header { border-bottom: 1px solid var(--line); }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; padding-top: 1.1rem; padding-bottom: 1.1rem; }
+  .brand { font-weight: 700; letter-spacing: .18em; font-size: .85rem; color: var(--text); }
+  .brand:hover { color: var(--accent); }
+  nav a { margin-left: 1.2rem; font-size: .9rem; }
+  .hero { padding: 4.2rem 0 3.2rem; text-align: center; }
+  .menubar-mock {
+    display: flex; justify-content: flex-end; align-items: center;
+    gap: 1.1rem; padding: .45rem 1rem;
+    background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+    max-width: 30rem; margin: 0 auto 2.4rem;
+    font-size: .8rem; color: var(--muted);
+  }
+  .menubar-mock .icon-active {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 1.7rem; height: 1.7rem; border-radius: 6px;
+    background: var(--accent); color: #141414; font-size: 1rem;
+  }
+  h1 { font-size: 2.3rem; font-weight: 800; margin: 0 0 .7rem; letter-spacing: -.02em; }
+  .tagline { font-size: 1.15rem; color: var(--muted); margin: 0 auto 2.3rem; max-width: 34rem; }
+  .buttons { display: flex; gap: .9rem; justify-content: center; flex-wrap: wrap; }
+  .btn {
+    display: inline-block; padding: .8rem 1.6rem; border-radius: 12px;
+    font-weight: 700; font-size: 1rem; border: 1px solid var(--line);
+  }
+  .btn-primary { background: var(--accent); color: #141414; border-color: transparent; }
+  .btn-primary:hover { background: var(--accent-hover); color: #141414; }
+  .btn-ghost { color: var(--text); }
+  .btn-ghost:hover { border-color: var(--accent); color: var(--accent); }
+  .meta-note { font-size: .82rem; color: var(--muted); margin-top: 1.2rem; }
+  section { padding: 2.6rem 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 1.25rem; margin: 0 0 1.2rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1rem; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 1.1rem 1.2rem; font-size: .92rem; }
+  .card b { display: block; margin-bottom: .35rem; }
+  .card span { color: var(--muted); }
+  ol.steps { padding-left: 1.4rem; }
+  ol.steps li { margin-bottom: .8rem; }
+  .callout {
+    background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--accent);
+    border-radius: 10px; padding: .9rem 1.1rem; font-size: .9rem; color: var(--muted); margin-top: 1.2rem;
+  }
+  code {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 6px;
+    padding: .12rem .45rem; font-family: "SF Mono", ui-monospace, Menlo, monospace; font-size: .85em;
+  }
+  pre {
+    background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+    padding: .9rem 1.1rem; overflow-x: auto;
+  }
+  pre code { background: none; border: none; padding: 0; }
+  footer { border-top: 1px solid var(--line); padding: 2.2rem 0 3rem; text-align: center; font-size: .85rem; color: var(--muted); }
+  footer .brand { font-size: .8rem; }
+  footer p { margin: .5rem 0 0; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="https://hetkaptah.com">HETKAPTAH</a>
+    <nav>
+      <a href="https://github.com/Het-Ka-Ptah/scroll-switch">Source</a>
+      <a href="support/">Support</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <div class="menubar-mock" aria-hidden="true">
+      <span>EN</span><span>⌘</span><span>spotify</span>
+      <span class="icon-active" title="Scroll Switch">🖱️</span>
+    </div>
+    <h1>Scroll Switch</h1>
+    <p class="tagline">One click in the menu bar to switch Apple's <b>Natural Scrolling</b> — Trackpad Mode ↔ Mouse Mode. No System Settings, no logging out, no clutter.</p>
+    <div class="buttons">
+      <a class="btn btn-primary" href="https://github.com/Het-Ka-Ptah/scroll-switch/releases/latest">Download for macOS</a>
+      <a class="btn btn-ghost" href="https://github.com/Het-Ka-Ptah/scroll-switch">View Source on GitHub</a>
+    </div>
+    <p class="meta-note">Free &amp; open source (GNU GPL v3) · macOS 13.0+ · Apple Silicon &amp; Intel · under 1&nbsp;MB · no permissions required</p>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>What it does</h2>
+    <div class="grid">
+      <div class="card"><b>🖱️ One-click toggle</b><span>Left-click the menu bar icon and every running app follows instantly — the same trick Apple's own System Settings uses.</span></div>
+      <div class="card"><b>🎯 Always honest</b><span>Every switch is verified by reading the real system preference back, and the banner claims only what was confirmed.</span></div>
+      <div class="card"><b>🔒 No permissions</b><span>No Accessibility, no Input Monitoring, no network access — the only internet call is the update check you trigger yourself.</span></div>
+      <div class="card"><b>⚖️ Universal &amp; tiny</b><span>One small file that runs natively on Apple Silicon and Intel Macs, signed locally, with zero entitlements.</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Install in three steps</h2>
+    <ol class="steps">
+      <li>Download <code>ScrollSwitch-1.2.0-universal.dmg</code> from the <a href="https://github.com/Het-Ka-Ptah/scroll-switch/releases/latest">Releases page</a>.</li>
+      <li>Open the disk image and drag <b>Scroll Switch</b> into the Applications folder.</li>
+      <li>Open the app once — its icon lives at the right end of the menu bar. Right-click it for options, left-click to switch.</li>
+    </ol>
+    <div class="callout">
+      <b>First time only:</b> this free build is ad-hoc signed, so macOS shows a warning when you first open it.
+      Right-click the app in Applications → <b>Open</b> → <b>Open</b> again (or System Settings → Privacy &amp; Security →
+      <b>Open Anyway</b>). After that it opens normally forever.
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Verify your download</h2>
+    <p>The checksum is published with every release. To confirm your copy is untouched:</p>
+    <pre><code>shasum -a 256 ScrollSwitch-1.2.0-universal.dmg</code></pre>
+    <p>Compare the result with the value in <code>SHA256SUMS.txt</code> attached to the release.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Free forever — and supported by kindness</h2>
+    <p>Scroll Switch is licensed under the <a href="https://github.com/Het-Ka-Ptah/scroll-switch/blob/main/LICENSE">GNU GPL v3</a>:
+    you can use, study, and modify it freely, and every fork stays free and open source too.
+    If it saves you time every day, an optional <a href="support/">donation</a> keeps the apps coming.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="https://hetkaptah.com">HETKAPTAH</a>
+    <p>Your Digital Monument — <a href="https://hetkaptah.com">hetkaptah.com</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
