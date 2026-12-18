@@ -1,0 +1,302 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0DA0207B5E628EED316A4F1D /* ScrollDirection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BF2BA87C70172391FB39A9E /* ScrollDirection.swift */; };
+		841DEACA09D85E35A3E17A02 /* Launch.swift in Sources */ = {isa = PBXBuildFile; fileRef = B339E8F2AE662E0545AB6773 /* Launch.swift */; };
+		65A27945A7C0A3B8D31FC9EF /* StatusBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E76361CEAAB9034E7AA40E2 /* StatusBarController.swift */; };
+		20B7CCC8C38DED250285B9C0 /* Banner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 160C05242181A64A22B0AE76 /* Banner.swift */; };
+		E4A184C8A8BC8CA491E17F97 /* LaunchAtLogin.swift in Sources */ = {isa = PBXBuildFile; fileRef = E53CC32AE21EF6C8F0B75BC2 /* LaunchAtLogin.swift */; };
+		7C1D42F0A9E34B21D5C60E1A /* UpdateCheck.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F9B08D54E7A2C61AF84D97B /* UpdateCheck.swift */; };
+		90858E6C4C4C4FBA681CCA39 /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = DDAE546B06F3CA8CE62DB485 /* AppIcon.icns */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		9BF2BA87C70172391FB39A9E /* ScrollDirection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScrollDirection.swift; sourceTree = "<group>"; };
+		B339E8F2AE662E0545AB6773 /* Launch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Launch.swift; sourceTree = "<group>"; };
+		8E76361CEAAB9034E7AA40E2 /* StatusBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBarController.swift; sourceTree = "<group>"; };
+		160C05242181A64A22B0AE76 /* Banner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Banner.swift; sourceTree = "<group>"; };
+		E53CC32AE21EF6C8F0B75BC2 /* LaunchAtLogin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAtLogin.swift; sourceTree = "<group>"; };
+		3F9B08D54E7A2C61AF84D97B /* UpdateCheck.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpdateCheck.swift; sourceTree = "<group>"; };
+		69E1C7C64AB898D5679BF167 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		E1E439D8F94B48349F6531AC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		DDAE546B06F3CA8CE62DB485 /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = AppIcon.icns; sourceTree = "<group>"; };
+		4239DE21BE146EE66E5A7CAB /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		ABB0F64451253B4410144FC6 /* build.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = build.sh; sourceTree = "<group>"; };
+		D623A5DC987164B242F96FDB /* verify-macos.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = verify-macos.sh; sourceTree = "<group>"; };
+		A0C46B9B0B53B08114F79AB6 /* uninstall.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = uninstall.sh; sourceTree = "<group>"; };
+		B86ED7F78AC1362D64ADB2D4 /* ScrollSwitch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ScrollSwitch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F44C56AFF76BC56D8CD3BD62 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A64E56C22C9325691FF6C405 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				B339E8F2AE662E0545AB6773 /* Launch.swift */,
+				8E76361CEAAB9034E7AA40E2 /* StatusBarController.swift */,
+				160C05242181A64A22B0AE76 /* Banner.swift */,
+				E53CC32AE21EF6C8F0B75BC2 /* LaunchAtLogin.swift */,
+				3F9B08D54E7A2C61AF84D97B /* UpdateCheck.swift */,
+			);
+			path = App; sourceTree = "<group>";
+		};
+		40B2FC8E359E0F5BEAD24280 /* PoC */ = {
+			isa = PBXGroup;
+			children = (
+				69E1C7C64AB898D5679BF167 /* main.swift */,
+			);
+			path = PoC; sourceTree = "<group>";
+		};
+		BB1B5C3EB50091E56A37652F /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				9BF2BA87C70172391FB39A9E /* ScrollDirection.swift */,
+				A64E56C22C9325691FF6C405 /* App */,
+				40B2FC8E359E0F5BEAD24280 /* PoC */,
+			);
+			path = Sources; sourceTree = "<group>";
+		};
+		21C3299C32056BE811679F59 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				DDAE546B06F3CA8CE62DB485 /* AppIcon.icns */,
+			);
+			path = Resources; sourceTree = "<group>";
+		};
+		8F26459C0DB2C9A275BC3B39 /* Scripts */ = {
+			isa = PBXGroup;
+			children = (
+				ABB0F64451253B4410144FC6 /* build.sh */,
+				D623A5DC987164B242F96FDB /* verify-macos.sh */,
+				A0C46B9B0B53B08114F79AB6 /* uninstall.sh */,
+			);
+			path = Scripts; sourceTree = "<group>";
+		};
+		ADF3C3FE8923CEA1B61AF326 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B86ED7F78AC1362D64ADB2D4 /* ScrollSwitch.app */,
+			);
+			name = Products; sourceTree = "<group>";
+		};
+		34DF64820268F1731701E2E7 /* main */ = {
+			isa = PBXGroup;
+			children = (
+				E1E439D8F94B48349F6531AC /* Info.plist */,
+				BB1B5C3EB50091E56A37652F /* Sources */,
+				21C3299C32056BE811679F59 /* Resources */,
+				8F26459C0DB2C9A275BC3B39 /* Scripts */,
+				4239DE21BE146EE66E5A7CAB /* README.md */,
+				ADF3C3FE8923CEA1B61AF326 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BD3186AD395F4319451E7489 /* ScrollSwitch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D0424B79DFAB2A5DCCDAE6E2 /* Build configuration list for PBXNativeTarget "ScrollSwitch" */;
+			buildPhases = (
+				BCCB2CB8D85543A5541C12C4 /* Sources */,
+				F44C56AFF76BC56D8CD3BD62 /* Frameworks */,
+				F033DABA37C643BAB63261D8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ScrollSwitch;
+			productName = ScrollSwitch;
+			productReference = B86ED7F78AC1362D64ADB2D4 /* ScrollSwitch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1890E12FAC97E057B7C6F358 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					BD3186AD395F4319451E7489 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 46EBE905DABF08BA948289B8 /* Build configuration list for PBXProject "ScrollSwitch" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 34DF64820268F1731701E2E7;
+			productRefGroup = ADF3C3FE8923CEA1B61AF326 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BD3186AD395F4319451E7489 /* ScrollSwitch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F033DABA37C643BAB63261D8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				90858E6C4C4C4FBA681CCA39 /* AppIcon.icns in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BCCB2CB8D85543A5541C12C4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0DA0207B5E628EED316A4F1D /* ScrollDirection.swift in Sources */,
+				841DEACA09D85E35A3E17A02 /* Launch.swift in Sources */,
+				65A27945A7C0A3B8D31FC9EF /* StatusBarController.swift in Sources */,
+				20B7CCC8C38DED250285B9C0 /* Banner.swift in Sources */,
+				E4A184C8A8BC8CA491E17F97 /* LaunchAtLogin.swift in Sources */,
+				7C1D42F0A9E34B21D5C60E1A /* UpdateCheck.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		9D164E2A2BB4559047B757CF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = "DEBUG=1 $(inherited)";
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		9049C0135EB7A11F6FA11791 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		515FB60CCDA95639BEDF8945 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_USER_SELECTED_FILES = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited) @executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.scrollswitch.mac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		EA8AEA958368A580DA47B994 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_USER_SELECTED_FILES = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited) @executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.scrollswitch.mac;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		46EBE905DABF08BA948289B8 /* Build configuration list for PBXProject "ScrollSwitch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9D164E2A2BB4559047B757CF /* Debug */,
+				9049C0135EB7A11F6FA11791 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D0424B79DFAB2A5DCCDAE6E2 /* Build configuration list for PBXNativeTarget "ScrollSwitch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				515FB60CCDA95639BEDF8945 /* Debug */,
+				EA8AEA958368A580DA47B994 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 1890E12FAC97E057B7C6F358 /* Project object */;
+}
