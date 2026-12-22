@@ -4,6 +4,8 @@ A minimal, open-source macOS menu bar app by [HETKAPTAH](https://hetkaptah.com) 
 
 Natural Scrolling **on** is **Trackpad Mode**; off is **Mouse Mode**. One icon in the menu bar, no Dock icon, no clutter, and no special permissions required. Built with Swift and AppKit only.
 
+![Scroll Switch switching between Trackpad Mode and Mouse Mode](docs/assets/scroll-switch-demo.gif)
+
 ---
 
 ## Features
